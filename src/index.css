@@ -1,0 +1,40 @@
+body{
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main{
+  margin-top: 200px;
+  align-items: center;
+  border: 2px white solid;
+  padding: 40px;
+  border-radius: 10px;
+}
+h1{
+  color: white;
+}
+.brojac{
+  text-align: center;
+  color: white;
+}
+.brojac h1{
+  font-size: 3rem;
+}
+.buttons{
+  display: flex;
+  justify-content: space-evenly;
+  text-align: center;
+}
+button{
+  color: black;
+  background-color: greenyellow;
+  border-radius: 3px;
+  text-align: center;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 30px;
+}
